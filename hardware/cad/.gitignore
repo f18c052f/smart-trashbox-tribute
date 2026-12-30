@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+# 確かめに使う刷り物（作り直せる）。本番の 3 つの STL は入れてある
+stl/center-template.stl
+stl/bin-stop-gauge.stl
+fig/center-template.svg
+fig/center-plate.svg
+fig/bin-stop-gauge.svg

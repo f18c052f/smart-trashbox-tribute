@@ -1,0 +1,14 @@
+# 記録（人や部屋が写る。公開しない）と、試しの出力
+rec/
+log/
+*.npz
+*.npy
+# Python・C のできた物
+__pycache__/
+*.pyc
+*.so
+.venv/
+# KiCad の、使う人ごとの設定と控え
+*.kicad_prl
+*-backups/
+fp-info-cache

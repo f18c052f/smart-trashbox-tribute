@@ -1,0 +1,16 @@
+# Pi の電源を入れたら、catch.py を自分で流す（raspi のユーザーサービス。autostart/setup.sh が入れる）。
+# ネットワークは待たない（Wi-Fi が無い所でも動く）。
+# 手で別の形で流すときは、先に止める: systemctl --user stop trashbox（次に電源を入れると、また動く）
+[Unit]
+Description=smart trashbox
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/bin/sh %h/trashbox/autostart/start.sh
+Restart=always
+RestartSec=3
+TimeoutStopSec=15
+SuccessExitStatus=143
+
+[Install]
+WantedBy=default.target

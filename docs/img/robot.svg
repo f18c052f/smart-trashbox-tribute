@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="960" height="500" fill="#fff"/>
+<text x="24" y="32" font-size="17" font-weight="700">横から見た図</text><text x="560" y="32" font-size="17" font-weight="700">上から見た図（ゴミ箱を外したところ）</text>
+<!-- side: 1 mm = 1.05 px, floor y=460 -->
+<path d="M24,460H470" stroke="#1c2126" stroke-width="2"/>
+<path d="M125,72H355L332,319H148Z" fill="#eceff1" stroke="#495057" stroke-width="1.6"/>
+<text x="240" y="180" font-size="16" text-anchor="middle" font-weight="700">ゴミ箱（市販品）</text><text x="240" y="204" font-size="13" text-anchor="middle" fill="#3d454d">口の内側 Ø215mm</text>
+<rect x="151" y="319" width="178" height="6" fill="#b197fc" stroke="#7048e8"/><path d="M151,319v-42h8v42zM329,319v-42h-8v42z" fill="#b197fc" stroke="#7048e8"/>
+<rect x="155" y="325" width="13" height="53" fill="#f0a848" stroke="#ad6800"/><rect x="312" y="325" width="13" height="53" fill="#f0a848" stroke="#ad6800"/>
+<rect x="188" y="337" width="104" height="30" fill="#e6fcf5" stroke="#087f5b" stroke-dasharray="4 3"/><rect x="188" y="367" width="104" height="3" fill="#087f5b"/><text x="240" y="357" font-size="13" text-anchor="middle" fill="#087f5b">基板</text>
+<rect x="151" y="378" width="178" height="7" fill="#ffd43b" stroke="#ad6800"/>
+<rect x="172" y="387" width="136" height="44" fill="#dee2e6" stroke="#868e96"/><text x="240" y="414" font-size="13" text-anchor="middle">モータ 3 個</text>
+<circle cx="136" cy="430" r="29" fill="#495057"/><circle cx="344" cy="430" r="29" fill="#495057"/><circle cx="136" cy="430" r="7" fill="#ced4da"/><circle cx="344" cy="430" r="7" fill="#ced4da"/>
+<g font-size="13" fill="#1c2126"><text x="372" y="302">止め（ゴミ箱がずれない）</text><text x="372" y="327">ゴミ箱の板</text><text x="372" y="357">柱 4 本（50mm）</text><text x="372" y="387">中央板（170mm の四角）</text><text x="384" y="436">オムニホイール Ø56mm</text></g>
+<g stroke="#868e96"><path d="M334,298H368M334,322H368M328,352H368M332,382H368"/></g>
+<path d="M66,72V460" stroke="#1c2126" stroke-width="1.4"/><path d="M58,72H118M58,460H74" stroke="#1c2126" stroke-width="1.4"/><text x="58" y="270" font-size="15" font-weight="700" text-anchor="middle" transform="rotate(-90 52 270)">床から縁まで 37cm</text>
+<!-- top view: centre 755,262, 1 mm = 1.15 px -->
+<g transform="translate(755,262)">
+<circle r="127" fill="none" stroke="#adb5bd" stroke-dasharray="6 5"/>
+<rect x="-98" y="-98" width="196" height="196" rx="12" fill="#fff9db" stroke="#ad6800" stroke-width="1.6"/>
+<g id="w"><g transform="rotate(0) translate(0,-132)"><rect x="-32" y="-13" width="64" height="26" rx="5" fill="#495057"/><rect x="-21" y="16" width="42" height="74" rx="5" fill="#dee2e6" stroke="#868e96"/></g>
+<g transform="rotate(120) translate(0,-132)"><rect x="-32" y="-13" width="64" height="26" rx="5" fill="#495057"/><rect x="-21" y="16" width="42" height="74" rx="5" fill="#dee2e6" stroke="#868e96"/></g>
+<g transform="rotate(240) translate(0,-132)"><rect x="-32" y="-13" width="64" height="26" rx="5" fill="#495057"/><rect x="-21" y="16" width="42" height="74" rx="5" fill="#dee2e6" stroke="#868e96"/></g></g>
+<rect x="-52" y="-86" width="104" height="172" fill="#d3f9d8" fill-opacity=".55" stroke="#087f5b" stroke-dasharray="5 4"/>
+<text y="6" font-size="14" text-anchor="middle" fill="#087f5b" font-weight="700">基板 9×15cm</text>
+<g fill="#f0a848" stroke="#ad6800"><rect x="-93" y="-93" width="14" height="14"/><rect x="79" y="-93" width="14" height="14"/><rect x="-93" y="79" width="14" height="14"/><rect x="79" y="79" width="14" height="14"/></g>
+<path d="M0,-152V-192M-7,-182L0,-193L7,-182" stroke="#1864ab" stroke-width="3" fill="none"/><text x="14" y="-178" font-size="14" fill="#1864ab" font-weight="700">前</text>
+</g>
+<text x="755" y="446" font-size="14" text-anchor="middle">車輪は 120 度おき、中心から 115mm</text>
+<text x="755" y="468" font-size="13" text-anchor="middle" fill="#3d454d">灰色の点線はゴミ箱の口の外側</text><text x="755" y="488" font-size="13" text-anchor="middle" fill="#3d454d">重さは、電池と空のゴミ箱を載せて 約 1.5kg</text>
+</svg>

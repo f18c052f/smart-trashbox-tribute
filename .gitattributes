@@ -1,0 +1,7 @@
+# Pi と ESP32 へそのまま渡すので、どの PC で取り出しても改行は LF
+* text=auto eol=lf
+*.gif binary
+*.png binary
+*.mp4 binary
+*.pdf binary
+*.stl binary

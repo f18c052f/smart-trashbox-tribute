@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="960" height="430" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1864ab"/></marker></defs>
+<!-- flight -->
+<path d="M60,236H900" stroke="#6b747c" stroke-width="2"/>
+<path d="M120,150 C190,30 300,10 400,30 C560,60 660,130 700,176" fill="none" stroke="#adb5bd" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M120,150 C140,116 166,88 190,70" fill="none" stroke="#1098ad" stroke-width="5"/>
+<circle cx="120" cy="150" r="8" fill="#1c2126"/><circle cx="190" cy="70" r="9" fill="#e8590c"/><circle cx="700" cy="176" r="8" fill="#e8590c"/>
+<circle cx="82" cy="120" r="12" fill="#4a6580"/><path d="M82,134V196M82,196L70,236M82,196L94,236M82,150L118,150" stroke="#4a6580" stroke-width="7" stroke-linecap="round" fill="none"/>
+<text x="212" y="84" font-size="15" font-weight="700" fill="#c2500a">見つけた</text><text x="212" y="104" font-size="13" fill="#3d454d">落ちる所の最初の予測が出る</text>
+<path d="M468,186h34l-5,34h-24z" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="4 3"/><rect x="464" y="222" width="42" height="7" rx="2" fill="#ced4da"/>
+<path d="M683,186h34l-5,34h-24z" fill="#2b2f33"/><rect x="679" y="222" width="42" height="7" rx="2" fill="#868e96"/><circle cx="687" cy="232" r="4" fill="#495057"/><circle cx="713" cy="232" r="4" fill="#495057"/>
+<path d="M514,206H672" stroke="#1864ab" stroke-width="3" marker-end="url(#a)"/><text x="592" y="198" font-size="13" text-anchor="middle" fill="#1864ab">走る</text>
+<text x="485" y="176" font-size="13" text-anchor="middle" fill="#3d454d">待機位置</text><text x="734" y="180" font-size="15" font-weight="700" fill="#c2500a">ゴミ箱に入る</text>
+<!-- bars -->
+<g stroke="#ced4da"><path d="M190,262V408M700,262V408"/></g>
+<g font-size="13" text-anchor="end" fill="#1c2126"><text x="172" y="296">カメラと Pi</text><text x="172" y="332">無線</text><text x="172" y="368">ゴミ箱</text></g>
+<rect x="190" y="280" width="34" height="24" fill="#e8590c"/><rect x="226" y="280" width="474" height="24" fill="#a5d8ff"/><text x="463" y="297" font-size="13" text-anchor="middle">画像が届くたびに、位置を測って予測を直す（遅れ 約 15 ミリ秒）</text>
+<rect x="224" y="316" width="476" height="24" fill="#d0ebff"/><text x="463" y="333" font-size="13" text-anchor="middle">1 秒に 60 回、行き先を送る（片道 およそ 3 ミリ秒）</text>
+<rect x="230" y="352" width="470" height="24" fill="#ffd8a8"/><text x="463" y="369" font-size="13" text-anchor="middle">走りながら行き先を直し、落ちてくる瞬間に真下にいる</text>
+<text x="234" y="275" font-size="12.5" fill="#c2500a">見つけてから最初の指令まで 約 0.05 秒</text>
+<path d="M190,398H700" stroke="#1c2126" stroke-width="1.5"/><path d="M190,392v12M700,392v12" stroke="#1c2126" stroke-width="1.5"/>
+<rect x="346" y="386" width="198" height="24" fill="#fff"/><text x="445" y="403" font-size="15" font-weight="700" text-anchor="middle">およそ 0.8〜1.0 秒</text>
+</svg>

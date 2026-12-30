@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<!-- この画面だけで使う labwc の設定（いつものデスクトップの設定は使わない） -->
+<labwc_config>
+  <core><decoration>client</decoration></core>
+</labwc_config>

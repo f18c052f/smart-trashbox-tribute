@@ -1,0 +1,15 @@
+#!/bin/sh
+# Pi の計算の速さの上限を決める（電圧が足りなくなって、もっと遅くされるのを防ぐ）。setup.sh が /usr/local/sbin/ に入れ、raspi がパスワードなしで使う。
+#   sudo -n /usr/local/sbin/trashbox-cpu 1200   上限を 1200MHz にし、いつもその速さで動かす
+#   sudo -n /usr/local/sbin/trashbox-cpu 0      元に戻す（上限 1500MHz、忙しいときだけ速くする）
+# 電源を切ると元に戻る。電源を入れたときは start.sh が cpu-mhz の値で入れる。
+set -eu
+case "${1:-}" in
+  0) f=1500000; g=ondemand ;;
+  800|900|1000|1100|1200|1300|1400|1500) f=${1}000; g=performance ;;
+  *) echo '使い方: trashbox-cpu 0 か 800〜1500（100 ごと）'; exit 2 ;;
+esac
+P=/sys/devices/system/cpu/cpu0/cpufreq
+echo "$f" > $P/scaling_max_freq
+echo "$g" > $P/scaling_governor
+echo "上限 $(($(cat $P/scaling_max_freq) / 1000))MHz、$(cat $P/scaling_governor)"
