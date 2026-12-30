@@ -4,11 +4,18 @@
 
 *A trash bin that watches your throw with a depth camera, predicts where it will land, and drives there in time to catch it. Raspberry Pi 4 + RealSense D435 + ESP32 + a three-wheeled omni robot. The documents are in Japanese.*
 
-![投げた缶や丸めた紙を、ゴミ箱が走って受け止める](docs/img/catch.gif)
+![机に向かったまま後ろへ投げた缶を、ゴミ箱が走って受け止める](docs/img/photo/desk.webp)
 
-<sub>実際に床で投げたときの記録（投げた物の軌道、ゴミ箱の動き、時刻）から描いた CG です。入った投げの中から選んでいます。5 投分の動画: [catch.mp4](docs/img/catch.mp4)</sub>
+机に向かったまま、後ろを見ずに投げた缶を受け止めたところです。
 
-<!-- 実物の動画と写真は、ここに入れる -->
+<p>
+<img src="docs/img/photo/catch-paper.webp" width="300" alt="丸めた紙を投げると、ゴミ箱が走って受け止める">
+<img src="docs/img/photo/catch-can.webp" width="300" alt="缶を投げると、ゴミ箱が走って受け止める">
+</p>
+
+左は丸めた紙、右は缶です。どちらも、普通の速さのあとに、受け止める所をゆっくり（1/4 の速さで）もう一度流しています。
+
+<sub>どれも、入った投げを選んで載せています。入る割合は [下の表](#どのくらい入るか) にあります。大きい動画: [机から](docs/img/photo/desk.mp4)、[紙](docs/img/photo/catch-paper.mp4)、[缶](docs/img/photo/catch-can.mp4)</sub>
 
 ## できること
 
@@ -40,7 +47,17 @@
 
 ![投げてから受けるまで](docs/img/one-second.svg)
 
+次の絵は、実際に床で投げたときの記録（投げた物の軌道、ゴミ箱の動き、時刻）から描いた CG です。青い線が投げた物の通った道、黄色い輪が予測した落ちる所です。これも、入った投げから選んでいます（5 投分の動画: [catch.mp4](docs/img/catch.mp4)）。
+
+![記録から描いた CG。投げた物の軌道と、そこへ走るゴミ箱](docs/img/catch.gif)
+
 いちばん難しかったのは、**ゴミ箱が自分の位置を見失うこと**でした。急に走り出すと車輪が滑り、車輪の回転から計算した位置と、本当の位置がずれます。そこで、走っているあいだもカメラでゴミ箱の本当の位置を測り、その場で直しています。くわしくは [仕組み](docs/how-it-works.md) へ。
+
+## ゴミ箱の中身
+
+![完成したゴミ箱。下から、3 個の車輪とモータ、2 枚の板のあいだの基板と電池、LED、市販のゴミ箱](docs/img/photo/robot.jpg)
+
+市販のゴミ箱を、3D プリントした 2 枚の板に載せています。板のあいだに、手ではんだ付けした基板（ESP32 が載っています）と電池が入り、下に 3 個のモータとオムニホイールが付きます。青く光っているのは、準備中を知らせる LED です。部品、回路図、図面は [ハード](docs/hardware.md) にあります。
 
 ## 苦手なこと
 

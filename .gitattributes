@@ -2,6 +2,8 @@
 * text=auto eol=lf
 *.gif binary
 *.png binary
+*.jpg binary
+*.webp binary
 *.mp4 binary
 *.pdf binary
 *.stl binary
