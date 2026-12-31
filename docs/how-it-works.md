@@ -71,8 +71,10 @@
 
 ＋は、真上から見て、機体を反時計回りに回す向きです。
 
+表の値は、どの向きでも、次の 1 つの式で求められます。
+
 <details>
-<summary>計算式</summary>
+<summary><h3>計算式を開く: 3 輪の回る速さの求め方</h3></summary>
 
 $$u = -v_x \sin\theta + v_y \cos\theta + R \omega$$
 
