@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="960" height="420" fill="#fff"/>
+<text x="24.0" y="34.0" font-size="17" fill="#1c2126" text-anchor="start" font-weight="700">上から見た図</text>
+<rect x="95" y="150" width="170" height="170" rx="10" fill="none" stroke="#868e96" stroke-width="1.6"/>
+<path d="M180,235H365" stroke="#868e96" stroke-dasharray="5 4"/>
+<path d="M180,235L80.4,177.5" stroke="#868e96" stroke-dasharray="5 4"/>
+<g transform="translate(80.4,177.5) rotate(-150)"><rect x="-12" y="-28" width="24" height="56" rx="5" fill="#ced4da"/></g>
+<path d="M180,235L180.0,350.0" stroke="#868e96" stroke-dasharray="5 4"/>
+<g transform="translate(180.0,350.0) rotate(-270)"><rect x="-12" y="-28" width="24" height="56" rx="5" fill="#ced4da"/></g>
+<path d="M180,235L279.6,177.5" stroke="#868e96" stroke-dasharray="5 4"/>
+<g transform="translate(279.6,177.5) rotate(-30)"><rect x="-12" y="-28" width="24" height="56" rx="5" fill="#495057"/></g>
+<path d="M242,235A62,62 0 0 0 233.7,204.0" fill="none" stroke="#1c2126" stroke-width="1.6"/>
+<text x="250.0" y="224.0" font-size="14" fill="#1c2126" text-anchor="start">θ = 30°</text>
+<circle cx="180" cy="235" r="3.5" fill="#1c2126"/>
+<path d="M180.0,227.0L180.0,179.9" stroke="#1c2126" stroke-width="5" fill="none"/>
+<path d="M180.0,163.0L190.4,179.9L169.6,179.9Z" fill="#1c2126"/>
+<text x="170.0" y="183.0" font-size="15" fill="#1c2126" text-anchor="end" font-weight="700">前</text>
+<text x="299.6" y="139.5" font-size="15" fill="#1c2126" text-anchor="middle" font-weight="700">右前の輪</text>
+<text x="60.4" y="139.5" font-size="13" fill="#868e96" text-anchor="middle">左前の輪（150°）</text>
+<text x="180.0" y="388.0" font-size="13" fill="#868e96" text-anchor="middle">後ろの輪（270°）</text>
+<text x="520.0" y="34.0" font-size="17" fill="#1c2126" text-anchor="start" font-weight="700">前へ走るときの、右前の輪</text>
+<g transform="translate(705.0,330.0) rotate(-30)"><rect x="-22.799999999999997" y="-53.199999999999996" width="45.599999999999994" height="106.39999999999999" rx="9.5" fill="#ced4da"/></g>
+<path d="M609.7,165.0L705.0,110.0" stroke="#868e96" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M800.3,275.0L705.0,110.0" stroke="#868e96" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M705.0,330.0L779.8,286.8" stroke="#868e96" stroke-width="7" fill="none"/>
+<path d="M800.3,275.0L787.1,299.4L772.5,274.2Z" fill="#868e96"/>
+<path d="M705.0,330.0L621.6,185.5" stroke="#e4572e" stroke-width="7" fill="none"/>
+<path d="M609.7,165.0L634.2,178.2L609.0,192.8Z" fill="#e4572e"/>
+<path d="M705.0,330.0L705.0,133.7" stroke="#1c2126" stroke-width="7" fill="none"/>
+<path d="M705.0,110.0L719.6,133.7L690.4,133.7Z" fill="#1c2126"/>
+<text x="717.0" y="114.0" font-size="16" fill="#1c2126" text-anchor="start" font-weight="700">進む速さ 1</text>
+<text x="595.7" y="163.0" font-size="16" fill="#e4572e" text-anchor="end" font-weight="700">転がる向きの分 0.87</text>
+<text x="595.7" y="185.0" font-size="14" fill="#1c2126" text-anchor="end">モータで車輪を回す</text>
+<text x="814.3" y="279.0" font-size="16" fill="#5c636a" text-anchor="start" font-weight="700">軸に沿った分 0.5</text>
+<text x="814.3" y="301.0" font-size="14" fill="#1c2126" text-anchor="start">ローラーが転がる</text>
+</svg>
