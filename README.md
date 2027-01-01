@@ -2,7 +2,7 @@
 
 投げたゴミの落ちる場所を予測し、床を走って受け止めるゴミ箱です。
 
-*A trash bin that watches your throw with a depth camera, predicts where it will land, and drives there in time to catch it. Raspberry Pi 4 + RealSense D435 + ESP32 + a three-wheeled omni robot. The documents are in Japanese.*
+_A trash bin that watches your throw with a depth camera, predicts where it will land, and drives there in time to catch it. Raspberry Pi 4 + RealSense D435 + ESP32 + a three-wheeled omni robot. The documents are in Japanese._
 
 ![机に向かったまま後ろへ投げた缶を、ゴミ箱が走って受け止める](docs/img/photo/desk.webp)
 
@@ -34,10 +34,10 @@
 
 フローリングの部屋で、缶と丸めた紙を投げて測りました。
 
-| ゴミが落ちた場所（ゴミ箱の待機位置からの距離） | 投げた数 | 入った数 |
-|---|---|---|
-| 70cm 以内 | 19 | **14（74%）** |
-| 70cm より遠い（73〜113cm） | 12 | 4 |
+| ゴミが落ちた場所（ゴミ箱の待機位置からの距離） | 投げた数 | 入った数      |
+| ---------------------------------------------- | -------- | ------------- |
+| 70cm 以内                                      | 19       | **14（74%）** |
+| 70cm より遠い（73〜113cm）                     | 12       | 4             |
 
 31 投すべてを見つけて走り出しています。外れた理由と、最初の「9 投中 3」からどう改善したかは [結果](docs/results.md) にあります。
 
@@ -72,14 +72,14 @@
 
 ## 読む順番
 
-| 知りたいこと | 文書 |
-|---|---|
-| どうやって 1 秒で受けるのか | [仕組み](docs/how-it-works.md) |
+| 知りたいこと                       | 文書                           |
+| ---------------------------------- | ------------------------------ |
+| どうやって 1 秒で受けるのか        | [仕組み](docs/how-it-works.md) |
 | 目標と、いまの性能・スペックの一覧 | [性能とスペック](docs/spec.md) |
-| どのくらい入り、なぜ外れたか | [結果](docs/results.md) |
-| プログラムの構成と、PC での試し方 | [ソフト](docs/software.md) |
-| 部品、回路、基板、3D プリント | [ハード](docs/hardware.md) |
-| 同じ物を作って動かす | [作る・動かす](docs/build.md) |
+| どのくらい入り、なぜ外れたか       | [結果](docs/results.md)        |
+| プログラムの構成と、PC での試し方  | [ソフト](docs/software.md)     |
+| 部品、回路、基板、3D プリント      | [ハード](docs/hardware.md)     |
+| 同じ物を作って動かす               | [作る・動かす](docs/build.md)  |
 
 ```
 pi/         Raspberry Pi で動くプログラム（検出、予測、位置合わせ、身ぶり、操作画面）
@@ -95,6 +95,8 @@ docs/       文書と図
 [勝手に入るゴミ箱作った　Smart Trashbox（YouTube）](https://www.youtube.com/watch?v=NqDTE6dHpJw)
 
 元の作品とは別に個人で作ったもので、公式のものではありません。
+
+というか、元の作品って14年前（2012）なの…ヤバすぎ…
 
 ## ライセンス
 
