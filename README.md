@@ -100,4 +100,4 @@ docs/       文書と図
 
 [MIT](LICENSE) です。ただし、ゴミ箱のプログラム（`firmware/robot`）をビルドすると、別のライセンス（個人の非商用だけ）の Bluetooth ライブラリ BTstack が組み込まれます。商用で使うときは [作る・動かす の注意](docs/build.md#ライセンスの注意) を読んでください。
 
-Raspberry Pi is a trademark of Raspberry Pi Ltd. そのほかの製品名もそれぞれの会社の商標です。このリポジトリはどの会社とも関係ありません。
+Raspberry Pi は Raspberry Pi Ltd の商標です（Raspberry Pi is a trademark of Raspberry Pi Ltd）。そのほかの製品名は、それぞれの会社の商標です。このリポジトリは個人で作ったもので、これらの会社とは関係ありません。
