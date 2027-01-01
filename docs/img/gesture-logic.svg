@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="960" height="420" fill="#fff"/>
+<text x="165.0" y="34.0" font-size="17" fill="#1c2126" text-anchor="middle" font-weight="700">1. 指して止める</text>
+<path d="M165,274L50.6,110.6A199.5,199.5 0 0 1 279.4,110.6Z" fill="#e9ecef"/>
+<circle cx="165.0" cy="274.0" r="57.0" fill="none" stroke="#868e96" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="165.0" cy="84.0" r="21.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<ellipse cx="165" cy="274" rx="36.1" ry="20.9" fill="#6d7780"/>
+<circle cx="165.0" cy="274.0" r="4.0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<path d="M189.0,274.0L173.0,160.0" stroke="#1c2126" stroke-width="11" fill="none"/>
+<circle cx="173.0" cy="160.0" r="8.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<text x="189.0" y="164.0" font-size="14" fill="#1c2126" text-anchor="start" font-weight="700">手</text>
+<text x="203.0" y="89.0" font-size="14" fill="#1c2126" text-anchor="start" font-weight="700">ゴミ箱</text>
+<text x="165.0" y="352.0" font-size="13" fill="#5c636a" text-anchor="middle">点線は、体の中心から 30cm</text>
+<text x="165.0" y="382.0" font-size="15" fill="#1c2126" text-anchor="middle">手がゴミ箱の方を向いて</text>
+<text x="165.0" y="405.0" font-size="15" fill="#1c2126" text-anchor="middle" font-weight="700">0.5 秒止まる</text>
+<text x="480.0" y="34.0" font-size="17" fill="#e4572e" text-anchor="middle" font-weight="700">2a. 引き寄せる → 呼ぶ</text>
+<path d="M480,274L365.6,110.6A199.5,199.5 0 0 1 594.4,110.6Z" fill="#e9ecef"/>
+<circle cx="480.0" cy="274.0" r="57.0" fill="none" stroke="#868e96" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="480.0" cy="84.0" r="21.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<ellipse cx="480" cy="274" rx="36.1" ry="20.9" fill="#6d7780"/>
+<circle cx="480.0" cy="274.0" r="4.0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<path d="M504.0,274.0L488.0,160.0" stroke="#ced4da" stroke-width="11" fill="none"/>
+<circle cx="488.0" cy="160.0" r="8.0" fill="#ced4da" stroke="none" stroke-width="1.5"/>
+<path d="M504.0,274.0L524.0,240.0" stroke="#1c2126" stroke-width="11" fill="none"/>
+<path d="M524.0,240.0L490.0,211.3" stroke="#1c2126" stroke-width="11" fill="none"/>
+<circle cx="490.0" cy="211.3" r="8.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="524.0" cy="240.0" r="5.5" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<path d="M462.0,160.0L462.0,202.5" stroke="#e4572e" stroke-width="5" fill="none"/>
+<path d="M462.0,215.3L453.2,199.3L470.8,199.3Z" fill="#e4572e"/>
+<text x="480.0" y="382.0" font-size="15" fill="#1c2126" text-anchor="middle">手が、体の方へ</text>
+<text x="480.0" y="405.0" font-size="15" fill="#1c2126" text-anchor="middle" font-weight="700">12cm 以上縮む</text>
+<text x="795.0" y="34.0" font-size="17" fill="#e4572e" text-anchor="middle" font-weight="700">2b. 横へ払う → どかす</text>
+<path d="M795,274L680.6,110.6A199.5,199.5 0 0 1 909.4,110.6Z" fill="#e9ecef"/>
+<circle cx="795.0" cy="274.0" r="57.0" fill="none" stroke="#868e96" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="795.0" cy="84.0" r="21.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<ellipse cx="795" cy="274" rx="36.1" ry="20.9" fill="#6d7780"/>
+<circle cx="795.0" cy="274.0" r="4.0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<path d="M819.0,274.0L803.0,160.0" stroke="#ced4da" stroke-width="11" fill="none"/>
+<circle cx="803.0" cy="160.0" r="8.0" fill="#ced4da" stroke="none" stroke-width="1.5"/>
+<path d="M819.0,274.0L891.7,213.6" stroke="#1c2126" stroke-width="11" fill="none"/>
+<circle cx="891.7" cy="213.6" r="8.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<path d="M817.0,152.0Q871,154.0 890.7,187.6" stroke="#e4572e" stroke-width="5" fill="none"/>
+<path d="M894.7,200.6L881.7,188.6L899.7,182.6Z" fill="#e4572e"/>
+<text x="795.0" y="382.0" font-size="15" fill="#1c2126" text-anchor="middle">腕を伸ばしたまま、横へ</text>
+<text x="795.0" y="405.0" font-size="15" fill="#1c2126" text-anchor="middle" font-weight="700">18cm 以上動く</text>
+<path d="M322.0,56.0L322.0,408.0" stroke="#e9ecef" stroke-width="2" fill="none"/>
+<path d="M637.0,56.0L637.0,408.0" stroke="#e9ecef" stroke-width="2" fill="none"/>
+</svg>

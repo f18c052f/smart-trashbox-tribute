@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="'Yu Gothic','Hiragino Sans','Noto Sans JP',sans-serif">
+<rect width="960" height="430" fill="#fff"/>
+<text x="24.0" y="34.0" font-size="17" fill="#1c2126" text-anchor="start" font-weight="700">1. 床を測る（横から見た図）</text>
+<text x="500.0" y="34.0" font-size="17" fill="#1c2126" text-anchor="start" font-weight="700">2. ゴミ箱の座標と合わせる（上から見た図）</text>
+<path d="M24.0,340.0L456.0,340.0" stroke="#e4572e" stroke-width="3" fill="none"/>
+<path d="M108.0,116.0L150.0,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L166.1,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L182.2,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L198.3,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L214.4,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L230.6,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L246.7,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L262.8,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L278.9,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L295.0,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L359.4,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L375.6,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L391.7,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L407.8,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L423.9,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<path d="M108.0,116.0L440.0,340.0" stroke="#e9ecef" stroke-width="1.2" fill="none"/>
+<circle cx="150.0" cy="338.0" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="166.1" cy="339.5" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="182.2" cy="345.0" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="198.3" cy="342.0" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="214.4" cy="335.1" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="230.6" cy="340.0" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="246.7" cy="338.1" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="262.8" cy="340.4" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="278.9" cy="335.2" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="295.0" cy="340.7" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="359.4" cy="340.7" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="375.6" cy="344.7" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="391.7" cy="340.9" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="407.8" cy="341.5" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="423.9" cy="335.5" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<circle cx="440.0" cy="346.8" r="4.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<rect x="304.0" y="268.0" width="44.0" height="72.0" rx="0" fill="none" stroke="#868e96" stroke-width="1.6" />
+<circle cx="304.0" cy="282.0" r="4.0" fill="#adb5bd" stroke="none" stroke-width="1.5"/>
+<circle cx="304.0" cy="300.0" r="4.0" fill="#adb5bd" stroke="none" stroke-width="1.5"/>
+<circle cx="304.0" cy="318.0" r="4.0" fill="#adb5bd" stroke="none" stroke-width="1.5"/>
+<circle cx="316.0" cy="268.0" r="4.0" fill="#adb5bd" stroke="none" stroke-width="1.5"/>
+<circle cx="334.0" cy="268.0" r="4.0" fill="#adb5bd" stroke="none" stroke-width="1.5"/>
+<g transform="rotate(22 96 110)"><rect x="72" y="96" width="40" height="28" rx="4" fill="#1c2126"/><rect x="110" y="101" width="8" height="18" fill="#1c2126"/></g>
+<path d="M96.0,142.0L96.0,329.0" stroke="#e4572e" stroke-width="2.5" fill="none"/>
+<path d="M96.0,337.0L90.5,327.0L101.5,327.0Z" fill="#e4572e"/>
+<path d="M96.0,134.0L90.5,144.0L101.5,144.0Z" fill="#e4572e"/>
+<text x="86.0" y="236.0" font-size="15" fill="#e4572e" text-anchor="end" font-weight="700">高さ</text>
+<path d="M122.0,110.0L246.0,110.0" stroke="#868e96" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+<path d="M118.0,119.0L238.0,167.0" stroke="#1c2126" stroke-width="1.8" fill="none"/>
+<path d="M192,110A96,96 0 0 1 185.0,146.0" fill="none" stroke="#e4572e" stroke-width="2.5"/>
+<text x="202.0" y="134.0" font-size="15" fill="#e4572e" text-anchor="start" font-weight="700">傾き</text>
+<text x="360.0" y="290.0" font-size="13" fill="#5c636a" text-anchor="start">椅子など</text>
+<text x="360.0" y="308.0" font-size="13" fill="#5c636a" text-anchor="start">（面に乗らない）</text>
+<text x="240.0" y="372.0" font-size="15" fill="#1c2126" text-anchor="middle">床に写った点は、1 枚の面に並ぶ</text>
+<path d="M480.0,56.0L480.0,410.0" stroke="#e9ecef" stroke-width="2" fill="none"/>
+<path d="M560.0,372.0L882.0,372.0" stroke="#1c2126" stroke-width="2.5" fill="none"/>
+<path d="M890.0,372.0L880.0,377.5L880.0,366.5Z" fill="#1c2126"/>
+<path d="M560.0,372.0L560.0,78.0" stroke="#1c2126" stroke-width="2.5" fill="none"/>
+<path d="M560.0,70.0L565.5,80.0L554.5,80.0Z" fill="#1c2126"/>
+<text x="896.0" y="377.0" font-size="15" fill="#1c2126" text-anchor="start" font-weight="700">右</text>
+<text x="560.0" y="62.0" font-size="15" fill="#1c2126" text-anchor="middle" font-weight="700">前</text>
+<circle cx="560.0" cy="372.0" r="5.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<text x="556.0" y="396.0" font-size="13" fill="#1c2126" text-anchor="middle">カメラの真下</text>
+<path d="M720.0,244.0L686.8,258.9" stroke="#868e96" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M686.8,258.9L674.4,209.2" stroke="#868e96" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M674.4,209.2L743.9,191.9" stroke="#868e96" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M743.9,191.9L756.3,241.5" stroke="#868e96" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M756.3,241.5L720.0,244.0" stroke="#868e96" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<circle cx="686.8" cy="258.9" r="14.0" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="674.4" cy="209.2" r="14.0" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="743.9" cy="191.9" r="14.0" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="756.3" cy="241.5" r="14.0" fill="#fff" stroke="#868e96" stroke-width="2"/>
+<circle cx="720.0" cy="244.0" r="14.0" fill="#1c2126" stroke="none" stroke-width="1.5"/>
+<path d="M716.3,229.1L694.9,143.4" stroke="#e4572e" stroke-width="3" fill="none"/>
+<path d="M692.7,134.7L701.4,144.1L689.5,147.1Z" fill="#e4572e"/>
+<path d="M734.9,240.3L810.7,221.4" stroke="#e4572e" stroke-width="3" fill="none"/>
+<path d="M819.4,219.2L810.0,227.9L807.0,216.0Z" fill="#e4572e"/>
+<text x="690.0" y="123.5" font-size="14" fill="#e4572e" text-anchor="middle" font-weight="700">ゴミ箱の前</text>
+<text x="826.3" y="226.0" font-size="14" fill="#e4572e" text-anchor="start" font-weight="700">ゴミ箱の右</text>
+<path d="M566.0,368.0L708.0,253.0" stroke="#1c2126" stroke-width="1.4" fill="none" stroke-dasharray="3 4"/>
+<text x="724.0" y="280.0" font-size="14" fill="#1c2126" text-anchor="start" font-weight="700">始めた所</text>
+<text x="900.0" y="418.0" font-size="14" fill="#5c636a" text-anchor="end">黒: 床の座標　橙: ゴミ箱が数えている座標</text>
+</svg>
