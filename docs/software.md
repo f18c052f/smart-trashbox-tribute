@@ -1,6 +1,6 @@
 # ソフト
 
-プログラムは 3 つあり、Raspberry Pi（Python と、重い計算だけの C）、ゴミ箱の ESP32、中継役の ESP32 でそれぞれ動きます。
+プログラムは 3 つあり、Raspberry Pi（Python。重い計算だけは C）、ゴミ箱の ESP32、中継役の ESP32 でそれぞれ動きます。
 
 ![全体の構成](img/system.svg)
 
@@ -34,7 +34,7 @@
 | [autostart/](../pi/autostart) | 電源を入れたときに自動で始まるようにする設定 |
 | [sim.py](../pi/sim.py)・[gsim.py](../pi/gsim.py)・`test_*.py` | 実物なしで試すための、模擬のゴミ箱・人とテスト |
 
-使っているのは、標準ライブラリと numpy、カメラを読む pyrealsense2、画像に重ね書きする pillow、中継役とやり取りする pyserial です（pyserial は、Pi では無くても動きますが、PC で試すときは要ります）。OpenCV も機械学習のライブラリも使っていません。
+使っているのは、標準ライブラリと numpy、カメラの画像を取り込む pyrealsense2、画像に重ね書きする pillow、中継役とやり取りする pyserial です（pyserial は、Pi では無くても動きますが、PC で試すときは要ります）。OpenCV も機械学習のライブラリも使っていません。
 
 操作画面は Pi の中で動く Web ページです。インターネットにつながっていなくても、Pi につないだ画面で同じように使えます。
 
