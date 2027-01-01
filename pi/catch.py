@@ -2,7 +2,7 @@
 
 Pi では ~/trashbox/ に、このフォルダの中身を置く（../deploy.sh）。
 使うのは numpy・pyrealsense2（カメラを使うときだけ）と、あれば pyserial（Linux で無ければ proto.py が termios で開く）。
-動いているあいだは状態のページ（ui.py）を出す: 同じネットワークのスマホで http://<Pi の住所>:8081/ 、Pi につないだ画面で http://localhost:8081/ 。
+動いているあいだは状態のページ（ui.py）を出す: 同じネットワークのスマホで http://<Pi の IP アドレス>:8081/ 、Pi につないだ画面で http://localhost:8081/ 。
 操作（始める・次へ、この段を終える、止める）は、ページのボタン・Pi につないだキーボード・中継の BOOT のどれでもできる（ctl.py の表）。
 
 python3 catch.py session [--plan basic|day3|demo] [--from place|floor|calib|follow|run|gesture] [--dir ~/trashbox]

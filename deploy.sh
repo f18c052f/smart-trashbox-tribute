@@ -1,12 +1,12 @@
 #!/bin/sh
 # Pi に、git の決まった版の pi/ をそのまま入れる。書きかけの変更は入らない。PC の Git Bash・WSL・Linux・Mac から:
-#   sh deploy.sh raspi@<Pi の住所> [版]     版: タグかコミット。無ければ HEAD
+#   sh deploy.sh raspi@<Pi の IP アドレス> [版]     版: タグかコミット。無ければ HEAD
 # 入る所は Pi の ~/trashbox/。前の物は ~/trashbox/prev/ に 1 つの tgz で控える。前の版へ戻すときは、その版を付けてもう一度流す。
 # 動いているプログラム（trashbox）は止めて入れ、終わったらまた動かす。ゴミ箱が動いていないときに流す。
 # TRASHBOX_SH="sh -c" のようにすると、ssh の代わりにそれで流す（PC での試し用。HOME の下に入る）。
 set -eu
 cd "$(dirname "$0")"
-[ $# -ge 1 ] || { echo '使い方: sh deploy.sh raspi@<Pi の住所> [版]'; exit 1; }
+[ $# -ge 1 ] || { echo '使い方: sh deploy.sh raspi@<Pi の IP アドレス> [版]'; exit 1; }
 V=${2:-HEAD}
 SH=${TRASHBOX_SH:-ssh $1}
 ID="$(git show -s --format=%cd --date=format:%Y-%m-%d "$V^{commit}") $(git describe --tags --always "$V")"

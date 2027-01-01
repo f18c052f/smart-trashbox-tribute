@@ -1,7 +1,7 @@
 #!/bin/sh
 # 電源を入れたら自分で動く設定を、まとめて 1 回で入れる。パスワードを打つのは、これを流すときの 1 回だけ。何度流してもよい。
-#   開発PC のターミナルから: ssh -t raspi@<Pi の住所> sudo sh trashbox/autostart/setup.sh
-#   元に戻す:               ssh -t raspi@<Pi の住所> sudo sh trashbox/autostart/setup.sh --undo
+#   開発PC のターミナルから: ssh -t raspi@<Pi の IP アドレス> sudo sh trashbox/autostart/setup.sh
+#   元に戻す:               ssh -t raspi@<Pi の IP アドレス> sudo sh trashbox/autostart/setup.sh --undo
 #
 # 入れるもの:
 #   1. /etc/sudoers.d/020_trashbox : raspi が、パスワードなしで「Pi を切る」「Wi-Fi を切る」「計算の速さの上限を変える」だけをできるようにする
